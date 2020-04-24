@@ -1,3 +1,5 @@
+# Application Architecture
+
 Application Architecture is to detail about how the application works, technologies used and how all the components communicate with each other with a pictorial representation.
 
 ![](https://github.com/auromirapps/CovidhBot/blob/master/ApplicatioinArchitecture.JPG)
