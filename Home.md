@@ -11,9 +11,9 @@ Build a covid-19 Chatbot, which will be able to tell us a number of cases availa
 
 Chatbot Requirements
 
-•	Chatbot should welcome the user
-•	Request the user’s name, email ID, mobile number and city name. Store the details in any cloud database
-•	Validations to be done while collecting the data
-•	Chatbot should give show details of Total active, Recovered and Cases for the city or country provided by the user.
-•	Send email to the user about the preventive measures to be taken for Covidh-19 Corona Virus
-•	Bot should provide the option to show map wise COVID cases in case a user is asking for a worldwide case of covid-19
+* 	Chatbot should welcome the user
+* 	Request the user’s name, email ID, mobile number and city name. Store the details in any cloud database
+* 	Validations to be done while collecting the data
+* 	Chatbot should give show details of Total active, Recovered and Cases for the city or country provided by the user.
+* 	Send email to the user about the preventive measures to be taken for Covidh-19 Corona Virus
+* 	Bot should provide the option to show map wise COVID cases in case a user is asking for a worldwide case of covid-19
